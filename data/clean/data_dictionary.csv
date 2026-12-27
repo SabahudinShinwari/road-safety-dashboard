@@ -1,0 +1,32 @@
+table,variable,data_type,meaning,measurement_level,origin,distinct_values
+collisions,collision_id,Text,Unique ID; links the two tables,Nominal,Original,101525
+collisions,date,Date,Date of the collision,Interval,Original,365
+collisions,hour,Whole number,"Hour of the day, 0-23",Interval (cyclic),Derived,24
+collisions,latitude,Decimal number,"Position, north-south",Interval,Original,82164
+collisions,longitude,Decimal number,"Position, east-west",Interval,Original,88044
+collisions,police_force,Text,Police force that recorded it,Nominal,Original,44
+collisions,severity,Text,"Worst injury: Slight, Serious or Fatal",Ordinal,Original,3
+collisions,adjusted_serious,Decimal number,"Official estimate (0-1) that the collision is serious, allowing for different recording systems",Ratio,Original,6557
+collisions,vehicles,Whole number,Number of vehicles,Ratio,Original,13
+collisions,casualties,Whole number,Number of people hurt,Ratio,Original,21
+collisions,speed_limit,Whole number,Speed limit in mph (20-70),Ratio,Original,6
+collisions,road_type,Text,"Single carriageway, roundabout and so on",Nominal,Original,6
+collisions,road_class,Text,"Motorway, A, B, C or unclassified",Ordinal,Original,7
+collisions,junction,Text,Type of junction,Nominal,Original,7
+collisions,light,Text,"Lighting, in detail",Nominal,Original,6
+collisions,weather_detail,Text,"Weather, in detail",Nominal,Original,9
+collisions,surface,Text,"Road surface: dry, wet and so on",Nominal,Original,6
+collisions,area,Text,Urban or rural,Nominal,Original,3
+collisions,month,Text,Month name,Ordinal,Derived,12
+collisions,weekday,Text,Day of the week,Ordinal,Derived,7
+collisions,serious_or_fatal,True/False,True if severity is Serious or Fatal,Nominal (yes/no),Derived,2
+collisions,adjusted_share,Decimal number,"adjusted_serious, with fatal collisions counted as 1",Ratio,Derived,6557
+collisions,lighting,Text,Daylight or darkness,Nominal,Derived,3
+collisions,weather,Text,"Weather, grouped",Nominal,Derived,6
+casualties,collision_id,Text,Links to the collision,Nominal,Original,101525
+casualties,age,Whole number,Age in years,Ratio,Original,102
+casualties,sex,Text,"Male, Female or Unknown",Nominal,Original,3
+casualties,casualty_class,Text,"Driver or rider, passenger, or pedestrian",Nominal,Original,3
+casualties,road_user,Text,How the person was travelling,Nominal,Derived,8
+casualties,severity,Text,"Injury: Slight, Serious or Fatal",Ordinal,Original,3
+casualties,serious_or_fatal,True/False,True if severity is Serious or Fatal,Nominal (yes/no),Derived,2

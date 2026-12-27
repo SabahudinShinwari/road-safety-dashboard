@@ -1,0 +1,180 @@
+== Descriptive statistics: collisions ==
+        vehicles  casualties  speed_limit
+count  101525.00   101525.00    101525.00
+mean        1.81        1.26        35.77
+std         0.69        0.82        14.64
+min         1.00        1.00        20.00
+25%         1.00        1.00        30.00
+50%         2.00        1.00        30.00
+75%         2.00        1.00        40.00
+max        17.00      142.00        70.00
+
+== Descriptive statistics: age ==
+count    125142.00
+mean         38.58
+std          19.75
+min           0.00
+25%          23.00
+50%          35.00
+75%          53.00
+max         105.00
+
+== Age by severity ==
+            count  mean   std  min   25%   50%   75%    max
+severity                                                   
+Slight    96059.0  37.8  19.2  0.0  23.0  35.0  51.0  100.0
+Serious   27545.0  40.7  21.1  0.0  23.0  37.0  57.0  100.0
+Fatal      1538.0  48.8  22.9  0.0  28.0  48.0  68.0  105.0
+
+== Spearman correlation ==
+             vehicles  casualties  speed_limit  hour
+vehicles         1.00        0.19         0.10 -0.00
+casualties       0.19        1.00         0.20  0.02
+speed_limit      0.10        0.20         1.00 -0.04
+hour            -0.00        0.02        -0.04  1.00
+
+== Collisions by severity ==
+          count  pct_of_total  fatal  serious_or_fatal_pct
+severity                                                  
+Fatal      1453           1.4   1453                 100.0
+Serious   25191          24.8      0                 100.0
+Slight    74881          73.8      0                   0.0
+
+== Collisions by month ==
+       count  pct_of_total  fatal  serious_or_fatal_pct
+month                                                  
+Apr     8315           8.2    131                  27.0
+Aug     8318           8.2    141                  28.7
+Dec     8405           8.3    128                  26.6
+Feb     7155           7.0     87                  24.5
+Jan     8163           8.0     99                  24.1
+Jul     8762           8.6    128                  26.4
+Jun     8725           8.6    117                  27.2
+Mar     8451           8.3    128                  26.0
+May     8849           8.7    129                  27.1
+Nov     9188           9.0    119                  24.8
+Oct     8613           8.5    132                  25.8
+Sep     8581           8.5    114                  26.4
+
+== Collisions by weekday ==
+           count  pct_of_total  fatal  serious_or_fatal_pct
+weekday                                                    
+Friday     16811          16.6    248                  25.9
+Monday     14309          14.1    187                  25.4
+Saturday   13655          13.4    240                  28.4
+Sunday     11197          11.0    204                  28.6
+Thursday   15304          15.1    195                  25.8
+Tuesday    14880          14.7    175                  25.1
+Wednesday  15369          15.1    204                  25.5
+
+== Collisions by hour ==
+      count  pct_of_total  fatal  serious_or_fatal_pct
+hour                                                  
+0      1525           1.5     42                  32.8
+1      1032           1.0     30                  32.8
+2       789           0.8     21                  32.3
+3       651           0.6     19                  31.6
+4       634           0.6     25                  33.1
+5       952           0.9     25                  29.7
+6      1854           1.8     38                  27.3
+7      4248           4.2     51                  23.6
+8      6716           6.6     51                  21.4
+9      4493           4.4     42                  23.2
+10     4463           4.4     73                  26.4
+11     5069           5.0     70                  25.7
+12     5815           5.7     84                  26.4
+13     6148           6.1     72                  25.5
+14     6466           6.4    100                  26.3
+15     8381           8.3     89                  25.6
+16     8678           8.5     81                  25.5
+17     8877           8.7    101                  25.3
+18     6991           6.9     82                  27.2
+19     5356           5.3     68                  26.3
+20     4022           4.0     77                  28.0
+21     3368           3.3     83                  29.8
+22     2815           2.8     65                  31.0
+23     2182           2.1     64                  30.4
+
+== Collisions by area ==
+         count  pct_of_total  fatal  serious_or_fatal_pct
+area                                                     
+Rural    34373          33.9    932                  30.9
+Unknown      4           0.0      0                  50.0
+Urban    67148          66.1    521                  23.9
+
+== Collisions by speed_limit ==
+             count  pct_of_total  fatal  serious_or_fatal_pct
+speed_limit                                                  
+20           20045          19.7    103                  22.4
+30           49673          48.9    428                  24.8
+40            8886           8.8    164                  27.3
+50            4612           4.5    114                  29.6
+60           12709          12.5    470                  36.4
+70            5600           5.5    174                  25.5
+
+== Collisions by road_type ==
+                    count  pct_of_total  fatal  serious_or_fatal_pct
+road_type                                                           
+Dual carriageway    14610          14.4    268                  24.6
+One way street       2398           2.4      6                  20.6
+Roundabout           6795           6.7     43                  19.5
+Single carriageway  74150          73.0   1119                  27.9
+Slip road            1619           1.6     17                  20.0
+Unknown              1953           1.9      0                  10.7
+
+== Collisions by light ==
+                             count  pct_of_total  fatal  serious_or_fatal_pct
+light                                                                        
+Darkness - lighting unknown   1588           1.6     16                  23.4
+Darkness - lights lit        20705          20.4    267                  26.8
+Darkness - lights unlit        720           0.7     19                  28.9
+Darkness - no lighting        5682           5.6    268                  36.3
+Daylight                     72814          71.7    883                  25.3
+Unknown                         16           0.0      0                  25.0
+
+== Collisions by weather ==
+             count  pct_of_total  fatal  serious_or_fatal_pct
+weather                                                      
+Fine         84120          82.9   1265                  26.8
+Fog or mist    342           0.3     11                  32.2
+Other         3314           3.3     21                  20.8
+Rain         11110          10.9    151                  26.2
+Snow           254           0.3      2                  27.2
+Unknown       2385           2.3      3                  12.5
+
+== Collisions by junction ==
+                                                    count  pct_of_total  fatal  serious_or_fatal_pct
+junction                                                                                            
+Crossroads                                           9456           9.3     72                  24.4
+Junction with more than four arms (not roundabout)   1504           1.5      9                  26.5
+Not at junction or within 20 metres                 45333          44.7    948                  28.5
+Other junction                                       6762           6.7     74                  25.8
+T or staggered junction                             28198          27.8    277                  25.7
+Unknown                                              8128           8.0     44                  17.6
+Using private drive or entrance                      2144           2.1     29                  27.4
+
+== Casualties by severity ==
+          count  pct_of_total  fatal  serious_or_fatal_pct
+severity                                                  
+Fatal      1538           1.2   1538                 100.0
+Serious   27758          21.7      0                 100.0
+Slight    98587          77.1      0                   0.0
+
+== Casualties by road_user ==
+                  count  pct_of_total  fatal  serious_or_fatal_pct
+road_user                                                         
+Bus or minibus     2269           1.8      8                  15.9
+Car or taxi       67520          52.8    626                  16.3
+Cyclist           16042          12.5     79                  26.8
+E-scooter          1162           0.9     10                  35.8
+Motorcyclist      14966          11.7    380                  38.6
+Other or unknown   1298           1.0     28                  37.9
+Pedestrian        19978          15.6    364                  31.0
+Van or lorry       4648           3.6     43                  16.5
+
+== Casualties by sex ==
+         count  pct_of_total  fatal  serious_or_fatal_pct
+sex                                                      
+Female   48874          38.2    350                  19.2
+Male     77637          60.7   1188                  25.5
+Unknown   1372           1.1      0                   6.6

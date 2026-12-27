@@ -1,0 +1,23 @@
+check,found,action
+Duplicate records (same collision ID),0 collisions,None to remove
+"Duplicate casualties (same collision, vehicle and casualty number)",0 casualties,None to remove
+"Possible duplicates (same date, time and place, different ID)",2 collisions,"Kept: they have different police reference numbers, so they cannot be proved to be duplicates"
+Columns more than 80% missing (code -1),"6 columns: local_authority_district, junction_detail_historic, pedestrian_crossing_human_control_historic, pedestrian_crossing_physical_facilities_historic, special_conditions_at_site, carriageway_hazards_historic",Dropped: too little data to use; most are old versions of newer columns
+Dates and times stored as text,0 dates and 0 times could not be read,Converted to real dates and hours (00-23)
+Categories stored as number codes,"For example, weather 1 = Fine no high winds",Replaced with readable labels from the official data guide
+Missing or unknown: road_type,"1,953 (1.9%)",Kept and labelled 'Unknown'; not guessed
+Missing or unknown: junction,"8,128 (8.0%)",Kept and labelled 'Unknown'; not guessed
+Missing or unknown: light,16 (0.0%),Kept and labelled 'Unknown'; not guessed
+Missing or unknown: weather_detail,"2,385 (2.3%)",Kept and labelled 'Unknown'; not guessed
+Missing or unknown: surface,"1,976 (1.9%)",Kept and labelled 'Unknown'; not guessed
+Missing or unknown: area,4 (0.0%),Kept and labelled 'Unknown'; not guessed
+Missing map coordinates,2 collisions,"Kept, but not shown on the map"
+Invalid speed limits (not 20-70 mph),0,None to fix
+Coordinates outside Great Britain,0,None to fix
+Day of week does not match the date,0,None to fix
+Casualty count does not match the casualty file,0,None to fix
+Outliers: casualties in one collision,20 collisions with more than 10; the largest has 142 on 26 May 2025,"Kept: each count matches the casualty file, so these are real events and not typing errors"
+Outliers: vehicles in one collision,largest is 17,Kept: possible in a pile-up
+Derived attributes,"month, weekday, hour, serious_or_fatal, lighting, weather, road_user",Calculated from the original columns
+Missing ages (code -1),"2,741 casualties (2.1%)",Set to empty and left out of the age charts; not replaced by an average
+Very high ages,1 over 100; oldest 105,Kept: possible
