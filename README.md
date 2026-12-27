@@ -4,7 +4,7 @@
 
 An interactive Streamlit dashboard built from 101,525 police-recorded collisions and 127,883 casualties.
 
-**Live dashboard:** LIVE_LINK_HERE
+**Live dashboard:** [road-safety-dashboard-gb.streamlit.app](https://road-safety-dashboard-gb.streamlit.app)
 
 ![Dashboard overview](figures/dashboard_overview.png)
 
