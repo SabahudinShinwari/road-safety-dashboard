@@ -6,7 +6,7 @@ An interactive Streamlit dashboard built from 101,525 police-recorded collisions
 
 **Live dashboard:** [road-safety-dashboard-gb.streamlit.app](https://road-safety-dashboard-gb.streamlit.app)
 
-![Dashboard overview](figures/dashboard_overview.png)
+![Demo of the dashboard: filtering to rural 60 mph roads, then the other pages](figures/demo.gif)
 
 ## Main findings
 
@@ -20,6 +20,14 @@ An interactive Streamlit dashboard built from 101,525 police-recorded collisions
 The busiest hours are not the most serious: 25% of collisions from 15:00 to 17:59 are serious or fatal, against 33% from 00:00 to 04:59.
 
 These are patterns, not proof of cause. The data has no traffic volume, so it does not show risk per journey.
+
+## How to use the dashboard
+
+1. Open the [live dashboard](https://road-safety-dashboard-gb.streamlit.app). If it has been asleep, click the button to wake it and wait about 30 seconds.
+2. Use the **filters on the left** (months, area, weather and speed limit). Every page except Findings updates.
+3. Move through the pages at the top, from **Overview** to **Findings**.
+4. Hover over any chart to see exact numbers.
+5. Click **Reset filters** to see all the data again.
 
 ## Features
 
@@ -60,6 +68,7 @@ python src/eda.py     # figures and summary tables
 app.py               the dashboard
 src/clean.py         cleaning, checks and data dictionary
 src/eda.py           exploratory data analysis
+notebooks/           step-by-step cleaning and EDA in Google Colab
 data/clean/          cleaned data, cleaning log, data dictionary
 figures/             report figures and screenshots
 reports/             EDA tables
@@ -67,7 +76,7 @@ reports/             EDA tables
 
 ## Data and license
 
-Contains public sector information from the UK Department for Transport, licensed under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/).
+The code is under the [MIT License](LICENSE). The data contains public sector information from the UK Department for Transport, licensed under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/).
 
 ## About this project
 
